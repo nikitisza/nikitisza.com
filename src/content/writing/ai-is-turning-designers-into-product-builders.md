@@ -118,8 +118,6 @@ Now I want to hear from you.
 
 Has your role been getting broader lately, or are you getting more tightly scoped tickets?
 
-Tell me in the comments.
-
 **Research source**: "Working with AI" by Nathan Wilmers, Maxim Massenkoff and Peter McCrory, Anthropic (Nov 23, 2026). [https://www.anthropic.com/research/working-with-ai](https://www.anthropic.com/research/working-with-ai)
 
 Commentary and opinions in this article & video are my own.
