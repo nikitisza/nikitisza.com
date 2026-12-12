@@ -21,6 +21,9 @@ README Quick start instead.
   Never name the previous hosting service in docs, code or config.
   Niki's own writing in `src/content/` may mention it; leave it as she wrote it.
 - One small change at a time; show the user what changed and how to see it.
+- **Clean code, minimal comments.** Names and small pieces explain what the code does. Comment only a why the
+  code cannot show (a constraint, a workaround, a non-obvious decision), in one line where possible. No comments
+  that restate the code, narrate a change, or describe history.
 
 ## Commands
 
