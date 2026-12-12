@@ -1,18 +1,9 @@
 /* New design: warm paper colours, Europa Nuova + Minion Pro, IBM Plex Mono labels.
-   Used by src/layouts/NewLayout.astro. The old pages keep using niki-design.css. */
-
-@font-face { font-family: 'Europa Nuova'; src: url(../fonts/6156cae3771c7b74fa12ee84_EuropaNuovaRegular.woff) format('woff'); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Europa Nuova'; src: url(../fonts/6156cae3bc74b667e96dccb5_EuropaNuovaItalic.woff) format('woff'); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: 'Europa Nuova'; src: url(../fonts/6156cae32f7d93b60a0b63fc_EuropaNuovaBold.woff) format('woff'); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Europa Nuova'; src: url(../fonts/6156cae3e6bbfc1ea1096a12_EuropaNuovaExtraBold.woff) format('woff'); font-weight: 800; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Minion Pro'; src: url(../fonts/6156c1f4a132182e79808280_MinionPro-Regular.woff) format('woff'); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Minion Pro'; src: url(../fonts/6156c1f456aae0fb028570cd_MinionPro-It.woff) format('woff'); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: 'Minion Pro'; src: url(../fonts/6156c1f44a284fbdbeba591e_MinionPro-Semibold.woff) format('woff'); font-weight: 600; font-style: normal; font-display: swap; }
+   Used by src/layouts/NewLayout.astro. The old pages keep using niki-design.css.
+   --sans, --serif, --mono and --hand are defined in astro.config.mjs. */
 
 :root {
   --paper: #faf5ea; --sand: #efe4cf; --tomato: #e0563b; --ink: #23242b; --muted: #5a5a63; --card: #fffdf8;
-  --sans: 'Europa Nuova', Verdana, sans-serif; --serif: 'Minion Pro', Georgia, serif;
-  --mono: 'IBM Plex Mono', ui-monospace, monospace; --hand: 'Caveat', cursive;
   --pad: clamp(16px, 5vw, 72px); --max: 1176px;
 }
 * { box-sizing: border-box; }

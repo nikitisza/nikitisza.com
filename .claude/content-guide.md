@@ -81,7 +81,7 @@ Each page is one file in `src/pages/`: `index.astro` (home), `about.astro`, `ser
 (products, services, values, videos, logos) are arrays at the top of the file.
 
 - The banner, menu, newsletter band and footer are shared: `src/layouts/NewLayout.astro`.
-- Styles: `public/assets/css/new-design.css`. Colours and fonts are the variables at the top.
+- Styles: `public/assets/css/new-design.css`. Colours are the variables at the top; fonts are set in the `fonts` section of `astro.config.mjs`.
 - Links used on several pages (YouTube, newsletter, Gumroad shop): `src/lib/links.ts`.
 - The page title and search description: the `title` and `description` passed to `<NewLayout>`. About, Services,
   Resources, Sketchnotes and Writing still read theirs from `src/fragments/<page>.json`.

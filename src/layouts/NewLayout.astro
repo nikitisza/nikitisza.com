@@ -1,6 +1,7 @@
 ---
 // Page shell for the new design: banner, nav, newsletter band and footer.
 // Styles: public/assets/css/new-design.css. The old pages keep using Layout.astro.
+import { Font } from 'astro:assets';
 import { YOUTUBE, NEWSLETTER, SHOP } from '../lib/links';
 
 interface Props {
@@ -37,9 +38,11 @@ const current = (href: string) => (path === href || path.startsWith(`${href}/`) 
     <link rel="icon" href="/assets/images/favicon/favicon-256.png" type="image/png" sizes="256x256" />
     <link rel="apple-touch-icon" href="/assets/images/favicon/apple-touch-icon.png" />
     {rss && <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="/writing/rss.xml" />}
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet" />
+    {/* Preload only what the top of every page shows. */}
+    <Font cssVariable="--sans" preload={[{ weight: 400, style: 'normal' }, { weight: 800 }]} />
+    <Font cssVariable="--serif" preload={[{ weight: 400, style: 'italic' }]} />
+    <Font cssVariable="--mono" preload={[{ weight: 400 }]} />
+    <Font cssVariable="--hand" />
     <link href="/assets/css/new-design.css" rel="stylesheet" />
     {/* The standard gtag loader, only on the real domain so local and preview runs send no hits. */}
     <script is:inline define:vars={{ GA_ID }}>
