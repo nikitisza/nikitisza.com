@@ -2,6 +2,7 @@
 export const YOUTUBE = 'https://www.youtube.com/channel/UCJQqF6pb2xj3yekYpc1QkZQ?sub_confirmation=1';
 export const NEWSLETTER = 'https://nikitisza.substack.com/';
 export const SHOP = 'https://nikitisza.gumroad.com/';
+export const COACHING_WAITLIST = 'https://forms.gle/1jtxbaZ2wwzbd49EA';
 
 // Display helpers for post lists.
 export const shortDate = (date?: Date) =>

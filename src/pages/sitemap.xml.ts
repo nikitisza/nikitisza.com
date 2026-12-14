@@ -2,7 +2,7 @@ import { getCollection } from 'astro:content';
 import type { APIContext } from 'astro';
 
 // Same URLs as the old site's sitemap: every page and every collection item, listed or not.
-const STATIC_PATHS = ['', '/about', '/resources', '/sketchnotes', '/writing', '/newsletter-archive', '/services'];
+const STATIC_PATHS = ['', '/about', '/resources', '/sketchnotes', '/writing', '/newsletter-archive', '/services', '/work-with-me'];
 const COLLECTIONS = ['writing', 'newsletter-archive'] as const;
 
 export const GET = async (context: APIContext) => {

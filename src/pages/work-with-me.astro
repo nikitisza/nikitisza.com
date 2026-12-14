@@ -1,0 +1,57 @@
+---
+import NewLayout from '../layouts/NewLayout.astro';
+import { COACHING_WAITLIST } from '../lib/links';
+
+const focusAreas = [
+  { title: 'Positioning', text: 'What you want to be known for, and which roles to go after' },
+  { title: 'Portfolio and case studies', text: 'Rewritten so a hiring manager sees your value in minutes' },
+  { title: 'AI and product builder workflows', text: 'So you come across as someone shaping where design is going, not someone worried about it' },
+  { title: 'Interview strategy', text: 'How to tell your story and close the final round' },
+];
+---
+
+<NewLayout
+  title="Work with me: 1:1 job search coaching for UX & product designers"
+  description="Paid 1:1 job search coaching for UX and product designers with Niki Tisza: positioning, portfolio, AI workflows and interview strategy. Join the waitlist."
+>
+  <header class="page-hero">
+    <p class="eyebrow">Work with me</p>
+    <h1>Unstuck: 1:1 Job Search Coaching for <em>UX &amp; Product Designers</em></h1>
+    <p class="lede">You're qualified. So why isn't anyone calling back?</p>
+    <div class="cta">
+      <a class="btn" href={COACHING_WAITLIST} target="_blank" rel="noopener">Join the waitlist</a>
+    </div>
+  </header>
+
+  <section class="section tight">
+    <div class="prose">
+      <p>You've sent the applications. You've redone the portfolio (again). Maybe you even made it to a final round or two. And still, nothing.</p>
+      <p>Here's what I see from the hiring side: most of the time, it's not your skills. It's how they come across. Case studies that walk through process instead of showing your decisions. A resume full of tasks instead of impact. A story that sounds like every other designer in the pile, right when AI is changing what "senior" looks like.</p>
+      <p>I've spent 15+ years in design, building and leading teams across Europe, New Zealand and North America. I'm also a career changer myself. I moved from banking into tech and learned English at 28, so I know what it feels like to start from behind and still win.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="section">
+      <h2>In our paid 1:1 sessions, we find the one thing holding you back <em>and fix it</em></h2>
+      <div class="tiles">
+        {focusAreas.map((area, i) => (
+          <div class="tile">
+            <span class="num">{i + 1}.</span>
+            <h3>{area.title}</h3>
+            <p>{area.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="talk">
+      <h2>Join the <em>waitlist</em></h2>
+      <p>This isn't a free audit or a group call. It's paid, focused, one-on-one work. I review every portfolio and resume myself before we meet, so I only take a few clients each week.</p>
+      <p>It takes about 2 minutes. Tell me where you're stuck, and you'll get first access to paid spots when they open, matched to the session format that fits you.</p>
+      <a class="btn" href={COACHING_WAITLIST} target="_blank" rel="noopener">Join the waitlist</a>
+    </div>
+  </section>
+</NewLayout>
