@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>2027: Design is a conversation with AI | How I redesigned my website with Claude by Niki Tisza</title><meta name="description" content="A step-by-step walkthrough you can follow"><meta property="og:title" content="2027: Design is a conversation with AI | How I redesigned my website with Claude by Niki Tisza"><meta property="og:description" content="A step-by-step walkthrough you can follow"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="google-site-verification" content="Dk6szGDapc-v3A7BjgN-AS29VyqQd7WiZtMLw_CLiak"><link rel="icon" href="/assets/images/favicon/favicon-32.png" type="image/png" sizes="32x32"><link rel="icon" href="/assets/images/favicon/favicon-256.png" type="image/png" sizes="256x256"><link rel="apple-touch-icon" href="/assets/images/favicon/apple-touch-icon.png"><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="/writing/rss.xml"><style>@font-face{font-family:"Europa Nuova-8faa4dd380abc821";src:url("/_astro/fonts/bb0916a3d666791d.woff") format("woff");font-display:swap;font-weight:400;font-style:normal;}@font-face{font-family:"Europa Nuova-8faa4dd380abc821";src:url("/_astro/fonts/d979f1b46f5547b6.woff") format("woff");font-display:swap;font-weight:400;font-style:italic;}@font-face{font-family:"Europa Nuova-8faa4dd380abc821";src:url("/_astro/fonts/48290a24080e49cb.woff") format("woff");font-display:swap;font-weight:700;font-style:normal;}@font-face{font-family:"Europa Nuova-8faa4dd380abc821";src:url("/_astro/fonts/381a71f3581639c6.woff") format("woff");font-display:swap;font-weight:800;font-style:normal;}@font-face{font-family:"Europa Nuova-8faa4dd380abc821 fallback: Arial";src:local("Arial");font-display:swap;font-weight:400;font-style:normal;size-adjust:107.3384%;ascent-override:90.5249%;descent-override:27.3849%;line-gap-override:0%;}@font-face{font-family:"Europa Nuova-8faa4dd380abc821 fallback: Arial";src:local("Arial");font-display:swap;font-weight:400;font-style:italic;size-adjust:107.3384%;ascent-override:90.5249%;descent-override:27.3849%;line-gap-override:0%;}@font-face{font-family:"Europa Nuova-8faa4dd380abc821 fallback: Arial Bold";src:local("Arial Bold");font-display:swap;font-weight:700;font-style:normal;size-adjust:99.6948%;ascent-override:97.4654%;descent-override:29.4845%;line-gap-override:0%;}@font-face{font-family:"Europa Nuova-8faa4dd380abc821 fallback: Arial Bold";src:local("Arial Bold");font-display:swap;font-weight:800;font-style:normal;size-adjust:99.6948%;ascent-override:97.4654%;descent-override:29.4845%;line-gap-override:0%;}:root{--sans:"Europa Nuova-8faa4dd380abc821","Europa Nuova-8faa4dd380abc821 fallback: Arial","Europa Nuova-8faa4dd380abc821 fallback: Arial Bold",Verdana,sans-serif;}</style><link rel="preload" href="/_astro/fonts/bb0916a3d666791d.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="/_astro/fonts/381a71f3581639c6.woff" as="font" type="font/woff" crossorigin><style>@font-face{font-family:"Minion Pro-ee8c9e1c6763bf54";src:url("/_astro/fonts/4b13b9b19d526be5.woff") format("woff");font-display:swap;font-weight:400;font-style:normal;}@font-face{font-family:"Minion Pro-ee8c9e1c6763bf54";src:url("/_astro/fonts/ce4bcd03f469a9b1.woff") format("woff");font-display:swap;font-weight:400;font-style:italic;}@font-face{font-family:"Minion Pro-ee8c9e1c6763bf54";src:url("/_astro/fonts/04fb4395efbd3cae.woff") format("woff");font-display:swap;font-weight:600;font-style:normal;}@font-face{font-family:"Minion Pro-ee8c9e1c6763bf54 fallback: Times New Roman";src:local("Times New Roman");font-display:swap;font-weight:400;font-style:normal;size-adjust:99.6923%;ascent-override:72.9244%;descent-override:27.3843%;line-gap-override:20.0617%;}@font-face{font-family:"Minion Pro-ee8c9e1c6763bf54 fallback: Times New Roman";src:local("Times New Roman");font-display:swap;font-weight:400;font-style:italic;size-adjust:99.6923%;ascent-override:72.9244%;descent-override:27.3843%;line-gap-override:20.0617%;}@font-face{font-family:"Minion Pro-ee8c9e1c6763bf54 fallback: Times New Roman";src:local("Times New Roman");font-display:swap;font-weight:600;font-style:normal;size-adjust:99.6923%;ascent-override:72.9244%;descent-override:27.3843%;line-gap-override:20.0617%;}:root{--serif:"Minion Pro-ee8c9e1c6763bf54","Minion Pro-ee8c9e1c6763bf54 fallback: Times New Roman",Georgia,serif;}</style><link rel="preload" href="/_astro/fonts/ce4bcd03f469a9b1.woff" as="font" type="font/woff" crossorigin><style>@font-face{font-family:"IBM Plex Mono-5e3718fdfb3b029e";src:url("/_astro/fonts/c7badacef09f3c2d.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:400;font-style:normal;}@font-face{font-family:"IBM Plex Mono-5e3718fdfb3b029e";src:url("/_astro/fonts/d24207bc4518df49.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:500;font-style:normal;}:root{--mono:"IBM Plex Mono-5e3718fdfb3b029e",ui-monospace,monospace;}</style><link rel="preload" href="/_astro/fonts/c7badacef09f3c2d.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:Caveat-323798a1531381f1;src:url("/_astro/fonts/66c567eb73318adb.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:600;font-style:normal;}:root{--hand:Caveat-323798a1531381f1,cursive;}</style><link href="/assets/css/new-design.css" rel="stylesheet"><script>(function(){const GA_ID = "G-5ZTFNSGM61";
+
+      if (location.hostname === 'nikitisza.com' || location.hostname === 'www.nikitisza.com') {
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
+        document.head.appendChild(script);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', GA_ID, { anonymize_ip: false });
+      }
+    })();</script></head><body><div class="topbar"><span class="msg">New video: How UX designers prototype in 2027</span><a href="/writing/how-ux-designers-prototype-in-2027">Watch →</a></div><nav class="nav" aria-label="Main"><a class="logo" href="/">nikitisza<span>.</span>com</a><span class="links"><a href="/about">About</a><a href="/writing" aria-current="page">Writing</a><a href="/sketchnotes">Sketchnotes</a><a href="/resources">Resources</a><a href="/work-with-me">Work with me</a></span><a class="yt" href="https://www.youtube.com/channel/UCJQqF6pb2xj3yekYpc1QkZQ?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 18 13" aria-hidden="true"><rect width="18" height="13" rx="3.5" fill="#e0563b"></rect><path d="M7 3.6v5.8L11.8 6.5z" fill="#fff"></path></svg>YouTube channel</a></nav><header class="article-head"><a class="textlink back" href="/writing">← All writing</a><p class="eyebrow">6 Dec 2026 · 9 min read</p><h1>2027: Design is a conversation with AI | How I redesigned my website with Claude</h1><p class="lede">A step-by-step walkthrough you can follow</p><svg class="squiggle" viewBox="0 0 560 12" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 Q 10 0 20 6 T 40 6 T 60 6 T 80 6 T 100 6 T 120 6 T 140 6 T 160 6 T 180 6 T 200 6 T 220 6 T 240 6 T 260 6 T 280 6 T 300 6 T 320 6 T 340 6 T 360 6 T 380 6 T 400 6 T 420 6 T 440 6 T 460 6 T 480 6 T 500 6 T 520 6 T 540 6 T 560 6" fill="none" stroke="#e0563b" stroke-width="2.5"></path></svg></header><article class="article"><p>I've been a designer for over 15 years. I've built my website three times: once by hand,  once with a lot of swearing, and once in a website builder Webflow.</p>
+<p>This week I did it a fourth time. It took one evening, and I mostly just… talked.</p>
+<p>No Figma file.</p>
+<p>No handoff.</p>
+<p>No "I'll fix the CSS on the weekend."</p>
+<p>I used Claude (in the Claude desktop app, the Code tab) on my laptop, pointed at my website's folder, and we redesigned every page together: home, about, writing, resources, sketchnotes, services, and all of my articles.</p>
+<p>This isn't a "the robots are coming for designers" post. It's the opposite. It's a tutorial. I'll walk you through what I did, in order, so you can do the same with your own site.</p>
+<figure style="padding-bottom:33.723653395784545%" class="w-richtext-align-normal w-richtext-figure-type-video"><div><iframe src="https://www.youtube.com/embed/U9hVfrEHsH0" title="How I redesigned my website with Claude" scrolling="no" frameborder="0" allowfullscreen="true"></iframe></div></figure>
+<p><strong>👉 <a href="https://youtu.be/U9hVfrEHsH0">Click to watch the video on YouTube!</a></strong></p>
+<h2 id="what-you-need-before-you-start">What you need before you start</h2>
+<ul>
+<li><strong>Your website as files on your laptop.</strong> Mine is a simple static site (Astro) that lives in a GitHub repository and publishes itself to GitHub Pages whenever I push a change. If your site lives inside a website builder, ask Claude to help you move it out first. It’s a project on it’s own, if you are still at that step, <a href="/writing/i-quit-webflow-now-my-website-costs-0-to-host">watch my tutorial first</a>, then come back to this video/article, it’s easy and Claude will help you if you get stuck.</li>
+<li><strong>Claude</strong>, with access to that folder.</li>
+<li><strong>Your domain</strong>, and a login to wherever you manage it (mine is Cloudflare).</li>
+<li><strong>Opinions.</strong> Seriously. Have opinions so that you can instruct Claude what you want to achieve. This is the part you can't outsource.</li>
+</ul>
+<h2 id="step-1-start-small-publish-one-article">Step 1: Start small. Publish one article.</h2>
+<p>My first ask was boring on purpose: <em>"I want to post my Medium article on my website. Here's the link."</em></p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="My first message to Claude: I want to post my Medium article on my website" src="/images/writing/how-i-redesigned-my-website-with-claude/01.jpg"></div></figure>
+<p>Claude opened the article, noticed it was members-only and could only see half of it, and asked me to paste the rest. Which was fair enough.</p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Claude asking for the Medium link and laying out its plan" src="/images/writing/how-i-redesigned-my-website-with-claude/02.jpg"></div></figure>
+<p>You have multiple options: let Claude login, connect Playwright to scan and save your article, or just simply copy and paste your article into Claude. I did the last option.</p>
+<p>Then it did the stuff I always forget:</p>
+<ul>
+<li>saved the header image <strong>on my own site</strong> (so it doesn't break if Medium changes something), and shrank it from 1.3 MB to 260 KB,</li>
+<li>turned my YouTube link into an embedded video,</li>
+<li>spotted that I wrote "leave a comment here", but my site doesn't have comments, and suggested removing it,</li>
+<li>and pointed my "read next" link at <strong>my own copy</strong> of that article instead of Medium.</li>
+</ul>
+<p>Then it showed me the post in a local preview, and only published when I said "publish it".</p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Claude's summary of the new post and what it changed from the Medium version" src="/images/writing/how-i-redesigned-my-website-with-claude/03.jpg"></div></figure>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="The finished article on my website" src="/images/writing/how-i-redesigned-my-website-with-claude/04.jpg"></div></figure>
+<p>👉 <strong>Tip:</strong> start with one small, real task. You'll learn how the back-and-forth works before you trust it with your homepage.</p>
+<h2 id="step-2-let-it-find-the-things-you-didnt-know-were-broken">Step 2: Let it find the things you didn't know were broken</h2>
+<p>While checking the new post, Claude noticed something I had no idea about: my site wasn't secure. No HTTPS certificate, so many browsers would show a "not private" warning.</p>
+<p>The reason? Two DNS records still pointed to my old host. It explained exactly which records to change, I changed them in Cloudflare (it can't log in for me, and honestly, that’s a good thing), and it took care of everything on the GitHub side: requested the certificate, turned on HTTPS, and tested all 188 old addresses of my site to make sure none of them broke.</p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Claude reporting the post is live and flagging a domain problem" src="/images/writing/how-i-redesigned-my-website-with-claude/05.jpg"></div></figure>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Claude walking me through the DNS fix in Cloudflare" src="/images/writing/how-i-redesigned-my-website-with-claude/06.jpg"></div></figure>
+<p>Along the way it also:</p>
+<ul>
+<li>set up <strong>Google Search Console</strong> for me (I downloaded the verification file, it put it on the site),</li>
+<li>fixed my <strong>sitemap</strong>, which was still listing the old www addresses,</li>
+<li>and found that <strong>Google Analytics had stopped counting visits</strong> when I moved to the new domain. This was a single-line fix.</li>
+</ul>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Google Search Console with my site verified" src="/images/writing/how-i-redesigned-my-website-with-claude/07.jpg"></div></figure>
+<p>None of this was on my to-do list. All of it mattered. I feel that Claude was super proactive.</p>
+<p>👉 <strong>Tip:</strong> ask Claude to <em>check</em> things, not just <em>do</em> things. "Can you check the deploy?" turned into three fixes.</p>
+<h2 id="step-3-build-a-playground-before-you-touch-the-real-thing---its-optional">Step 3: Build a playground before you touch the real thing - it’s optional</h2>
+<p>Before redesigning anything, I asked for a sandbox: <em>"I want a playground on GitHub where we can try things out and I can take a look."</em></p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="My message asking for a playground on GitHub" src="/images/writing/how-i-redesigned-my-website-with-claude/08.jpg"></div></figure>
+<p>Claude set up a second copy of my site at <strong>playground.nikitisza.com</strong>. Same content, separate address, hidden from Google. Everything we tried went there first. My real site didn't change until I said so.</p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Claude explaining how the playground would work and asking for my OK" src="/images/writing/how-i-redesigned-my-website-with-claude/09.jpg"></div></figure>
+<p>This one decision made the whole project relaxed. I could say "no, that's ugly" twenty times without anyone seeing it.</p>
+<p>👉 <strong>Tip:</strong> never design on your live site. A playground costs five minutes to set up and saves you from yourself.</p>
+<h2 id="step-4-feed-it-your-inspiration-not-a-brief">Step 4: Feed it your inspiration, not a brief</h2>
+<p>I have a folder called <em>new website inspo</em>. Screenshots I've been saving for years: creator sites I love, slides from courses, coaching websites, portfolio pages.</p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="My new website inspo folder" src="/images/writing/how-i-redesigned-my-website-with-claude/10.jpg"></div></figure>
+<p>I told Claude: <em>"Look at everything in that folder and ideate with me. Don't publish anything. Just show me colour swatches and what the homepage could look like. Show me directions."</em></p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="My message asking Claude to ideate with me using my inspiration folder" src="/images/writing/how-i-redesigned-my-website-with-claude/11.jpg"></div></figure>
+<p>It came back with a design board, four directions with colour palettes, font pairings, and a homepage mockup for each, using <strong>my real headline, my photo and my latest posts</strong>:</p>
+<ol>
+<li><strong>Warm paper:</strong> cream, tomato red, ink, hand-drawn squiggles</li>
+</ol>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Direction A, Warm paper: colour swatches" src="/images/writing/how-i-redesigned-my-website-with-claude/12.jpg"></div></figure>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Direction A, Warm paper: homepage mockup" src="/images/writing/how-i-redesigned-my-website-with-claude/13.jpg"></div></figure>
+<ol start="2">
+<li><strong>Peach &amp; night sky:</strong> soft peach, coral, starry navy</li>
+</ol>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Direction B, Peach & night sky: colour swatches" src="/images/writing/how-i-redesigned-my-website-with-claude/14.jpg"></div></figure>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Direction B, Peach & night sky: homepage mockup" src="/images/writing/how-i-redesigned-my-website-with-claude/15.jpg"></div></figure>
+<ol start="3">
+<li><strong>Strategic plum:</strong> plum, lime highlighter, a stats bar</li>
+</ol>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Direction C, Strategic plum: colour swatches" src="/images/writing/how-i-redesigned-my-website-with-claude/16.jpg"></div></figure>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Direction C, Strategic plum: homepage mockup" src="/images/writing/how-i-redesigned-my-website-with-claude/17.jpg"></div></figure>
+<ol start="4">
+<li><strong>Me, evolved:</strong> my existing pink, just more polished</li>
+</ol>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Direction D, Me evolved: colour swatches" src="/images/writing/how-i-redesigned-my-website-with-claude/18.jpg"></div></figure>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Direction D, Me evolved: homepage mockup" src="/images/writing/how-i-redesigned-my-website-with-claude/19.jpg"></div></figure>
+<p>Each came with a short "best for / watch out / effort" note. That's the part that surprised me: it argued <em>against</em> its own ideas too.</p>
+<p>👉 <strong>Tip:</strong> mockups with your real content beat any mood board. You react to <em>your</em> site, not a template.</p>
+<h2 id="step-5-mix-match-and-be-picky">Step 5: Mix, match and be picky</h2>
+<p>I didn't pick one. I said something like: <em>"I love the colours and playfulness of the first one and how my photo sits on the side. I love the structure and copy of the plum one. Use the fonts I already use on my site. Replace 'join the newsletter' with my YouTube channel."</em></p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Claude summarising the four directions" src="/images/writing/how-i-redesigned-my-website-with-claude/20.jpg"></div></figure>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="My feedback: the colours of the first direction, the structure of the plum one, and a new photo" src="/images/writing/how-i-redesigned-my-website-with-claude/21.jpg"></div></figure>
+<p>And it just… combined them. My own fonts (Europa Nuova and Minion Pro), the warm paper colours, the plum layout, a tilted photo with a little "hi, that's me!" note.</p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Claude listing what it combined from each direction" src="/images/writing/how-i-redesigned-my-website-with-claude/22.jpg"></div></figure>
+<p>I asked for a font I liked (Ugly Dave); Claude checked and told me it's a paid font, so we kept a free one for now. I asked to weave "product" into my tagline; done in seconds.</p>
+<p>This is where it stopped feeling like a tool and started feeling like pairing with a junior designer who never gets tired and never takes feedback personally. Honestly, it was the most fun I had in the past 5 years working in design.</p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="The new homepage" src="/images/writing/how-i-redesigned-my-website-with-claude/23.jpg"></div></figure>
+<p>👉 <strong>Tip:</strong> describe what you <em>like</em> and what you <em>don't</em>, in plain words. "It looks scattered", "the images are too big", "this doesn't fit there". That's all the design language you need.</p>
+<h2 id="step-6-roll-it-out-page-by-page">Step 6: Roll it out, page by page</h2>
+<p>Once the homepage felt right, we did the rest of the site, one page at a time, always on the playground first:</p>
+<ul>
+<li><strong>About:</strong> I provided a new photo, my story kept in my own words, a product section renamed from "Free stuff" (it wasn't free!) to <strong>"Learn from my mistakes"</strong>, with a one-line promise under each product.</li>
+</ul>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="The new About page" src="/images/writing/how-i-redesigned-my-website-with-claude/24.jpg"></div></figure>
+<ul>
+<li><strong>Writing:</strong> latest posts as cards, plus a search box for all 182 articles.</li>
+</ul>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="The new Writing page with search" src="/images/writing/how-i-redesigned-my-website-with-claude/25.jpg"></div></figure>
+<ul>
+<li><strong>Resources:</strong> free things first, then a dark section with my Gumroad products, using the <strong>actual thumbnails</strong> from my shop.</li>
+</ul>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="The new Resources page" src="/images/writing/how-i-redesigned-my-website-with-claude/26.jpg"></div></figure>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="My Gumroad products on a dark background" src="/images/writing/how-i-redesigned-my-website-with-claude/27.jpg"></div></figure>
+<ul>
+<li><strong>Services:</strong> my old doodle icons recoloured to the new palette, and a logo strip of teams I've worked with. It even found the official logos on the companies' own websites, and asked before downloading them.</li>
+</ul>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="The new Services page" src="/images/writing/how-i-redesigned-my-website-with-claude/28.jpg"></div></figure>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Logos of teams I have worked with, and the free chat section" src="/images/writing/how-i-redesigned-my-website-with-claude/29.jpg"></div></figure>
+<ul>
+<li><strong>Every single article:</strong> new header, nicer images and videos, and "keep reading" suggestions at the end.</li>
+</ul>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="An article in the new design" src="/images/writing/how-i-redesigned-my-website-with-claude/30.jpg"></div></figure>
+<p>It also moved 26 old newsletter issues into my Writing section, ordered by date, and suggested better titles for the ones called things like "2021 December". (Nobody clicks on "2021 December".)</p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Suggested new titles for my old newsletter issues" src="/images/writing/how-i-redesigned-my-website-with-claude/31.jpg"></div></figure>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Claude summarising the Resources and newsletter changes" src="/images/writing/how-i-redesigned-my-website-with-claude/32.jpg"></div></figure>
+<p>My favourite part? Most rounds of feedback were one sentence from me, and a minute later the change was live on the playground, checked on desktop <em>and</em> phone.</p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="A change confirmed, live on the playground" src="/images/writing/how-i-redesigned-my-website-with-claude/33.jpg"></div></figure>
+<p>👉 <strong>Tip:</strong> keep feedback small and frequent. "Make the doodles bigger, remove the border" beats a larger brief.</p>
+<h2 id="step-7-ship-it">Step 7: Ship it</h2>
+<p>When everything felt right, I said: <em>"Put all of these new designs on my website."</em></p>
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="My message asking Claude to put the new design on my website" src="/images/writing/how-i-redesigned-my-website-with-claude/34.jpg"></div></figure>
+<p>Claude moved the playground version to my real site, updated the instructions it leaves for itself (so future sessions edit the right files), tested every old link again, checked that analytics was on, and published. Then it reset the playground so it's ready for the next experiment.</p>
+<p>That was it. New website, in 3 hours! ✨</p>
+<h2 id="what-i-learned">What I learned</h2>
+<p><strong>1. Design taste is still important.</strong> Claude made dozens of good suggestions. I still decided which ones were <em>me</em>. The design board was the starting point.</p>
+<p><strong>2. Say what you see.</strong> "This feels scattered" was enough for Claude. You don't need to know CSS or jargon. You need to know what you want.</p>
+<p><strong>3. Claude asks before anything risky.</strong> Publishing, downloading files, changing settings, creating a public repository. Every time, it stopped and asked me. I liked that more than I expected.</p>
+<p><strong>4. It catches the boring stuff.</strong> Broken analytics, insecure domain, old links, oversized images, a "Free" label on paid products. The stuff that quietly hurts you for months.</p>
+<p><strong>5. Keep your repo clean.</strong> My site's code is public, so I asked Claude to never publish anything sensitive. It remembered and checked it constantly.</p>
+<h2 id="try-it-yourself">Try it yourself</h2>
+<p>If you have a website you've been "meaning to redesign" for a year (hi 👋), here's your plan for the weekend:</p>
+<ol>
+<li>Get your site into a folder on your laptop.</li>
+<li>Ask Claude to publish one small thing, to learn the rhythm.</li>
+<li>Ask it to check your domain, HTTPS and analytics.</li>
+<li>Set up a playground.</li>
+<li>Point it at your inspiration folder and ask for directions.</li>
+<li>Be picky. Be specific. Repeat.</li>
+<li>Ship it.</li>
+</ol>
+<p>Web design in 2026 and beyond isn't about pushing pixels. It's about knowing what good looks like, and saying it out loud, and working with AI to build it for you, with you.</p>
+<p>If you try this, let me know, I'd love to see what you build.</p>
+<p>And subscribe, because why not?</p>
+<p>I’ll see you again!</p>
+</article><section class="section"><h2 class="center">Keep <em>reading</em></h2><div class="cards"><a class="card" href="/writing/i-quit-webflow-now-my-website-costs-0-to-host"><span class="kicker">2 Dec 2026 · 12 min</span><h3>I quit Webflow | Now my website costs $0 to host</h3><p>How to set up a site with Claude Code &amp; GitHub</p></a><a class="card" href="/writing/ai-is-turning-designers-into-product-builders"><span class="kicker">29 Nov 2026 · 8 min</span><h3>AI Is Turning Designers Into Product Builders (Anthropic Research)</h3><p>Here’s how &amp; why - my take</p></a><a class="card" href="/writing/please-dont-subscribe-i-need-something-else"><span class="kicker">21 Nov 2026 · 2 min</span><h3>Please don’t subscribe (I need something else)</h3><p>YouTube Partner Program changes</p></a></div><p class="more"><a class="textlink" href="/writing">All writing →</a></p></section><section class="newsletter"><div class="inner"><div><h2>Notes for designers <em>who want to grow</em></h2><p>Career moves, research, product, AI at work. Straight to your inbox.</p></div><div><a class="btn" href="https://nikitisza.substack.com/" target="_blank" rel="noopener">Subscribe</a></div></div></section><footer class="foot"><span>© Niki Tisza</span><span class="social"><a href="https://www.linkedin.com/in/nikitisza/" target="_blank" rel="noopener">LinkedIn</a><a href="https://nikitisza.medium.com/" target="_blank" rel="noopener">Medium</a><a href="https://www.instagram.com/itsmenikitisza" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/channel/UCJQqF6pb2xj3yekYpc1QkZQ?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a><a href="https://nikitisza.substack.com/" target="_blank" rel="noopener">Newsletter</a><a href="https://nikitisza.gumroad.com/" target="_blank" rel="noopener">Gumroad shop</a></span></footer></body></html>
