@@ -1,6 +1,6 @@
 # nikitisza.com
 
-Static Astro site for Niki Tisza (www.nikitisza.com), published to GitHub Pages from the `gh-pages` branch.
+Static Astro site for Niki Tisza (https://nikitisza.com), published to GitHub Pages from the `gh-pages` branch.
 Content is Markdown and HTML files in the repo. Read [README.md](README.md) for the folder map.
 
 ## Session start
@@ -45,7 +45,8 @@ Details and examples are in [.claude/content-guide.md](.claude/content-guide.md)
 ## Deploy
 
 Push to `main`. GitHub Actions builds, checks the old URLs, and publishes to `gh-pages`. Never push to `gh-pages`
-yourself. Commit and push only when the user asks. Steps and troubleshooting: [.claude/deploy.md](.claude/deploy.md).
+yourself. Commit and push only when the user asks. The live site is https://nikitisza.com; `www` redirects to
+it. Steps and troubleshooting: [.claude/deploy.md](.claude/deploy.md).
 
 ## Trying things out
 
@@ -55,5 +56,3 @@ Experiments (a new design, a trial page) stay on this laptop: make the change, s
 ## Known gaps
 
 - There is no custom 404 page yet (GitHub Pages shows its own).
-- The site is not on its own domain until `public/CNAME` is added and DNS is switched (see `.claude/deploy.md`).
-  Until then the `github.io` address shows broken images and styles, because the site uses root-relative paths.

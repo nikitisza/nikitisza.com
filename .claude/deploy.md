@@ -21,24 +21,17 @@ The workflow is [../.github/workflows/deploy.yml](../.github/workflows/deploy.ym
 4. If the Actions run fails with a permission error: Settings > Actions > General > Workflow permissions > "Read and
    write permissions".
 
-## Going live on www.nikitisza.com
+## Domain
 
-The site uses root-relative paths (`/assets/...`, `/images/...`), so it only works at the root of a domain. The
-`https://nikitisza.github.io/nikitisza.com/` address shows a page without styles or images. That is expected; use
-`pnpm preview` to look at the built site until the domain is switched.
+The site is live on https://nikitisza.com, and `www.nikitisza.com` redirects there (301).
 
-1. Create `public/CNAME` containing one line: `www.nikitisza.com`. Commit and push (it ends up in `gh-pages`;
-   without it the next deploy removes the custom domain setting).
-2. DNS (where the domain is managed; today it points to the old host):
-   - `www`: CNAME to `nikitisza.github.io`
-   - `nikitisza.com` (apex): the A records listed in GitHub's guide "Managing a custom domain for your GitHub Pages
-     site" (check the current addresses there), so the bare domain redirects to `www`.
-3. Settings > Pages > Custom domain: `www.nikitisza.com`, then tick "Enforce HTTPS" once it is available.
-4. Check with `pnpm check-urls https://www.nikitisza.com`: expect all URLs 200.
-5. Only after that, end the old hosting plan.
-
-Lower the DNS TTL a day before the switch so you can go back quickly. To go back, point the DNS records to the old host
-again.
+- `public/CNAME` contains `nikitisza.com`. Keep it: without it the next deploy removes the custom domain setting.
+- DNS: `www` is a CNAME to `nikitisza.github.io`; the apex uses the A records listed in GitHub's guide "Managing a
+  custom domain for your GitHub Pages site".
+- Settings > Pages has the custom domain `nikitisza.com` with "Enforce HTTPS" on.
+- The site uses root-relative paths (`/assets/...`, `/images/...`), so it only works at the root of a domain.
+- To check the live site, run `pnpm check-urls https://nikitisza.com` and expect all URLs 200. The `www` address fails
+  this check, because it answers with a redirect.
 
 ## Test before pushing
 
