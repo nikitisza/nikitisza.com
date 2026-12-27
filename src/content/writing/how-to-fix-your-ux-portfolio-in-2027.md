@@ -50,6 +50,12 @@ At the very top, add a 10-second looping video of the real flow, not a slanted 3
 
 **What if it's a student or personal project with no launch data?** Never fake metrics. Use your honest testing results instead: "In before-and-after tests with 5 users, task completion rose from 2 out of 5 to 5 out of 5." You can also estimate what that change could mean for the business, as long as you label it as an estimate and show your assumptions.
 
+### Before and after
+
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Animation scrolling through the portfolio before: a headline about intuitive and delightful experiences, six concept projects, then a FlowPay case study with textbook headers, a wall of sticky notes, wireframes, metrics without context and a contact form" src="/images/writing/how-to-fix-your-ux-portfolio-in-2027/portfolio-before.webp"></div><figcaption>Before: a generic headline, concept projects and a wall of artifacts</figcaption></figure>
+
+<figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Animation scrolling through the portfolio after: a headline about turning messy constraints into shipped flows, three projects with results, then a FlowPay case study with the problem, role and outcome, two hard trade-offs, an interactive prototype and what to change next" src="/images/writing/how-to-fix-your-ux-portfolio-in-2027/portfolio-after.webp"></div><figcaption>After: a specific headline, real results, trade-offs and a working prototype</figcaption></figure>
+
 ## 2. Delete 70% of your artifacts
 
 Next, most portfolios hit you with a wall of textbook headers: Empathize, Define, Ideate, Wireframe, Prototype. And right under Empathize, there she is: "Sarah, 28, Marketing Manager. Sarah loves coffee and hates complicated apps."
