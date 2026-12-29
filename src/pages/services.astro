@@ -1,7 +1,7 @@
 ---
-// Services page (new design). Text from src/fragments/services.html; icons are recoloured copies
-// in public/images/pages/services/ (the originals stay for the old pages).
+// Services page (new design). Images are in public/images/pages/services/.
 import NewLayout from '../layouts/NewLayout.astro';
+import { COACHING_WAITLIST, MEDIA_KIT } from '../lib/links';
 import page from '../fragments/services.json';
 
 const MAIL = 'mailto:niki.tisza.design@gmail.com?subject=Enquiring%20-%20UX%20design%20professional%20services';
@@ -12,12 +12,29 @@ const values = [
   { name: 'Honesty', text: 'Receiving & giving feedback to move projects forward' },
   { name: 'Efficiency', text: 'A lean no-nonsense approach' },
 ];
+const newTab = { target: '_blank', rel: 'noopener' };
 const services = [
-  { icon: 'design-research', title: 'Design research', text: 'Find out what your customers want and what your business needs. Create customer journey, service blueprint, and personas.' },
-  { icon: 'ux-design', title: 'UX design', text: 'Create information architecture, task and user flow. Create wireframes and define the optimal functionality for your product.' },
-  { icon: 'visual-design', title: 'Visual design', text: "Create an aesthetically pleasing user experience through your product's visual language and brand guideline." },
-  { icon: 'usability-testing', title: 'Usability testing', text: 'Create and test prototypes or products with potential and real customers to make sure the user experience is smooth, and people want to use your product.' },
-  { icon: 'development-handoff', title: 'Development handoff', text: 'Collaborate with developers throughout the entire project to create a scalable, pixel perfect product that works and looks great.' },
+  {
+    title: 'Coaching',
+    image: { file: 'coaching.webp', width: 699, height: 640 },
+    audience: 'For designers, UX professionals and people in tech',
+    text: "You're good at your job, but it isn't coming across. We'll work 1:1 on your positioning, portfolio, interviews and how you use AI, so hiring managers can see what you bring. I've been on the hiring side, and I changed careers myself, from banking into tech.",
+    link: { label: 'Join the coaching waitlist', href: COACHING_WAITLIST, ...newTab },
+  },
+  {
+    title: 'Consulting',
+    image: { file: 'consulting.webp', width: 800, height: 565 },
+    audience: 'For companies and product teams',
+    text: 'Get senior UX expertise without hiring a full-time design leader. I help you work out what to build, test it with real users, and bring AI into the way your team designs. You get product design, research and AI leadership from someone who has done the work and led the teams.',
+    link: { label: 'Book a free 30-minute chat', href: MAIL },
+  },
+  {
+    title: 'Partnerships',
+    image: { file: 'partnerships.webp', width: 767, height: 640 },
+    audience: 'For brands, tools and event organizers',
+    text: "Put your product in front of 16,000+ designers, researchers, and tech builders. I create videos, LinkedIn posts, newsletter features and talks, and I only recommend tools I've tested and believe in.",
+    link: { label: 'See my media kit', href: MEDIA_KIT, ...newTab },
+  },
 ];
 const logos = [
   { name: 'Akamai', file: 'akamai.svg', h: 36 },
@@ -56,15 +73,17 @@ const logos = [
 
   <section class="section tight" id="services">
     <h2>What I <em>do</em></h2>
-    <div class="services">
-      {services.map((service) => (
-        <div class="service">
-          <img src={`/images/pages/services/${service.icon}.svg`} width="64" height="64" loading="lazy" alt="" />
-          <div>
-            <h3>{service.title}</h3>
-            <p>{service.text}</p>
+    <div class="offers">
+      {services.map(({ title, image, audience, text, link: { label, ...link } }) => (
+        <article class="tile offer">
+          <img src={`/images/pages/services/${image.file}`} width={image.width} height={image.height} loading="lazy" alt="" />
+          <div class="body">
+            <h3>{title}</h3>
+            <p class="audience">{audience}</p>
+            <p>{text}</p>
+            <a class="btn ghost" {...link}>{label}</a>
           </div>
-        </div>
+        </article>
       ))}
     </div>
   </section>

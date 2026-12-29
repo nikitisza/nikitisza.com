@@ -3,6 +3,7 @@ export const YOUTUBE = 'https://www.youtube.com/channel/UCJQqF6pb2xj3yekYpc1QkZQ
 export const NEWSLETTER = 'https://nikitisza.substack.com/';
 export const SHOP = 'https://nikitisza.gumroad.com/';
 export const COACHING_WAITLIST = 'https://forms.gle/1jtxbaZ2wwzbd49EA';
+export const MEDIA_KIT = 'https://docs.google.com/document/d/1vvzPnqn998i1mmIgTODmBbp38rwQr7JH/edit?usp=sharing&rtpof=true&sd=true';
 
 // Display helpers for post lists.
 export const shortDate = (date?: Date) =>

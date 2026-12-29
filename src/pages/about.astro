@@ -1,7 +1,7 @@
 ---
 // About page (new design). Text is Niki's, from src/fragments/about.html, regrouped into sections.
 import NewLayout from '../layouts/NewLayout.astro';
-import { YOUTUBE } from '../lib/links';
+import { MEDIA_KIT, YOUTUBE } from '../lib/links';
 
 const SRC = '?source=about_page-------------------------------------';
 const free = [
@@ -83,7 +83,7 @@ const free = [
       <p>I'm currently based in Canada, working full-time at <a href="https://www.akamai.com/" target="_blank" rel="noopener">Akamai</a>. I used to write for <a href="https://logrocket.com/" target="_blank" rel="noopener">LogRocket</a>.</p>
       <p>I'm always up for opportunities to consult, write, and collaborate creatively or simply share thoughts over a cup of coffee. I would love to hear from you.</p>
       <p>Check out the <a href="/services">services</a> I provide if you're looking for help with your project.</p>
-      <p>I'm available for projects, collaborations, podcasts, talks, consultation, and leading workshops. If you're interested in partnership, take a look at my <a href="https://docs.google.com/document/d/1vvzPnqn998i1mmIgTODmBbp38rwQr7JH/edit?usp=sharing&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Mediakit</a>.</p>
+      <p>I'm available for projects, collaborations, podcasts, talks, consultation, and leading workshops. If you're interested in partnership, take a look at my <a href={MEDIA_KIT} target="_blank" rel="noopener">Mediakit</a>.</p>
 
       <div class="pullquote">
         <span class="kicker">Byline for publications</span>

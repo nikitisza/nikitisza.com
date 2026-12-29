@@ -115,11 +115,14 @@ a.card:hover, a.tile:hover { transform: translate(-3px, -3px); box-shadow: 5px 5
 /* Services */
 .values { grid-template-columns: repeat(5, 1fr); }
 .values .tile { gap: 8px; }
-.services { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; }
-.service { flex: 0 1 calc((100% - 44px) / 3); background: var(--card); border: 1.5px solid var(--ink); border-radius: 12px; padding: 18px; display: flex; align-items: flex-start; gap: 14px; }
-.service img { width: 92px; height: 92px; flex: none; margin: -10px -6px -10px -10px; }
-.service h3 { font: 800 19px/1.2 var(--sans); letter-spacing: -0.01em; margin: 2px 0 6px; }
-.service p { margin: 0; font-size: 14.5px; line-height: 1.5; color: #4b4b53; }
+.offers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.offer { gap: 20px; }
+.offer img { width: 100%; height: 210px; object-fit: contain; }
+.offer .body { display: flex; flex-direction: column; flex: 1; }
+.offer h3 { font-size: 26px; letter-spacing: -0.02em; }
+.offer p { margin-bottom: 22px; }
+.offer .audience { font: italic 400 17px/1.3 var(--serif); color: var(--muted); margin: 6px 0 14px; text-wrap: balance; }
+.offer .btn { align-self: flex-end; margin-top: auto; }
 .eyebrow.light { color: #cfcac0; }
 /* One strip when everything fits; otherwise two strips (4 + 3), each kept on one line */
 .logos { margin: 18px auto 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 28px 48px; }
@@ -218,7 +221,10 @@ a.card:hover, a.tile:hover { transform: translate(-3px, -3px); box-shadow: 5px 5
 .foot a:hover { color: var(--paper); }
 
 
-@media (max-width: 1100px) { .products, .free-row { grid-template-columns: 1fr 1fr; } .values { grid-template-columns: repeat(3, 1fr); } .service { flex-basis: calc((100% - 22px) / 2); } }
+@media (max-width: 1100px) { .products, .free-row { grid-template-columns: 1fr 1fr; } .values { grid-template-columns: repeat(3, 1fr); } }
+
+@media (min-width: 921px) and (max-width: 1100px) { .offer .btn { font-size: 12px; padding-inline: 12px; } }
+@media (max-width: 920px) { .offers { grid-template-columns: 1fr; } }
 
 @media (max-width: 860px) {
   .hero, .page-hero.split { grid-template-columns: 1fr; }
@@ -228,7 +234,6 @@ a.card:hover, a.tile:hover { transform: translate(-3px, -3px); box-shadow: 5px 5
   .stats div:nth-child(3) { border-left: 0; }
   .cards, .videos { grid-template-columns: 1fr; }
   .products, .free-row, .values { grid-template-columns: 1fr; }
-  .service { flex-basis: 100%; }
   .article { font-size: 17px; }
   .article figure.w-richtext-align-fullwidth { margin-left: 0; margin-right: 0; }
   .article blockquote { font-size: 19px; }
