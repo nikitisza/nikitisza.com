@@ -63,7 +63,7 @@ Notice how much of it says what not to touch. If you leave that out, AI will hap
 
 <figure class="w-richtext-align-normal"><div><img loading="lazy" alt="The prompt in the Claude desktop app, with two wireframe sketches, three illustrations and a PDF of the copy attached" src="/images/writing/how-i-redesigned-my-services-page-with-ai/prompt.webp"></div><figcaption>The prompt</figcaption></figure>
 
-I asked for two versions. I chose B because all three services fit in one row.
+I asked for two versions. I chose B because all three services fit in one row. The tighter layout lets visitors see at first glance which service speaks to them.
 
 <figure class="w-richtext-align-normal"><div><img loading="lazy" alt="Design A: three full-width cards stacked in a column, each with the illustration on the left and the text and link on the right" src="/images/writing/how-i-redesigned-my-services-page-with-ai/design-a.webp"></div><figcaption>Design A</figcaption></figure>
 
@@ -73,7 +73,7 @@ I asked for two versions. I chose B because all three services fit in one row.
 
 I needed art for three services. If you grab illustrations from three different places, they look like three different people made them.
 
-I used the [Icons8 MCP](https://icons8.com/mcp), which connects their library of icons and illustrations to Claude. I asked for three illustrations in the same style as the bird already on my site: loose ink lines, soft watercolor and my brand color. About two minutes later, I had a mountain for coaching, a conversation for consulting and a handshake for partnerships.
+I used the [Icons8 MCP](https://icons8.com/mcp), which connects their library of icons and illustrations to Claude. I asked for three illustrations in the same style as a watercolor bird illustration I really liked: loose ink lines, soft watercolor and my brand color. About two minutes later, I had a mountain for coaching, a conversation for consulting and a handshake for partnerships.
 
 The shared style does a lot of work here. It's the same ink line, the same watercolor and the same red across all three. You see three different services, but one person behind them.
 
